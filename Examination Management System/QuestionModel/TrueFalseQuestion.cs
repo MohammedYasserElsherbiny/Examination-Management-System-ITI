@@ -7,10 +7,19 @@ namespace Examination_Management_System.QuestionModel
 {
     internal class TrueFalseQuestion : Question
     {
-        public override bool CheckAnswer(params Answer[] studentAnswer)
+        public override bool CheckAnswer(AnswerList studentAnswer)
         {
-            if (studentAnswer == null || studentAnswer.Length == 0) return false;
-            return studentAnswer[0].Equals(CorrectAnswer);
+            if (studentAnswer == null || studentAnswer.count == 0) return false;
+            if (studentAnswer.count != CorrectAnswers.count) return false;
+
+            studentAnswer.Sort();
+            CorrectAnswers.Sort();
+            for (int i = 0; i < studentAnswer.count; i++)
+            {
+                if (!studentAnswer[i].Equals(CorrectAnswers[i]))
+                    return false;
+            }
+            return true;
         }
 
         public override void Display()
@@ -24,9 +33,10 @@ namespace Examination_Management_System.QuestionModel
 
         public TrueFalseQuestion(string _header, string _body, int _marks, Answer _correctAnswer) : base(_header, _body, _marks)
         {
-            Answers.Add(new Answer { ID = 1, Text = "True" });
-            Answers.Add(new Answer { ID = 2, Text = "False" });
-            CorrectAnswer = _correctAnswer;
+            Answers.Add(new Answer ( 1,  "True" ));
+            Answers.Add(new Answer ( 2,  "False" ));
+            CorrectAnswers = new AnswerList();
+            CorrectAnswers.Add(_correctAnswer);
         }
     }
 }

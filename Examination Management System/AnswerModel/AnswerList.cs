@@ -33,5 +33,14 @@ namespace Examination_Management_System.AnswerModel
                 return _answers[index];
             }
         }
+        override public string ToString()
+        {
+            StringBuilder sb = new StringBuilder();
+            foreach (var answer in _answers)
+            {
+                sb.AppendLine(answer.ToString());
+            }
+            return sb.ToString();
+        }
     }
 }

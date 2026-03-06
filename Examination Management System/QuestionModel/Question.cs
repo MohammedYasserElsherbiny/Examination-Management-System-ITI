@@ -12,10 +12,9 @@ namespace Examination_Management_System.QuestionModel
         public string Body { get; set; }
         public int Marks { get; set; }
         public AnswerList Answers { get; set; }
-        public Answer CorrectAnswer { get; set; }
         public AnswerList CorrectAnswers { get; set; }
         public abstract void Display();
-        public abstract bool CheckAnswer(params Answer[] studentAnswer);
+        public abstract bool CheckAnswer(AnswerList studentAnswer);
         override public string ToString()
         {
             return $"{Header}\n{Body}\nMarks: {Marks}";

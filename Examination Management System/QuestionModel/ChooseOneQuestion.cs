@@ -7,10 +7,19 @@ namespace Examination_Management_System.QuestionModel
 {
     internal class ChooseOneQuestion : Question
     {
-        public override bool CheckAnswer(params Answer[] studentAnswer)
+        public override bool CheckAnswer(AnswerList studentAnswer)
         {
-            if (studentAnswer == null || studentAnswer.Length == 0) return false;
-            return studentAnswer[0].Equals(CorrectAnswer);
+            if (studentAnswer == null || studentAnswer.count == 0) return false;
+            if (studentAnswer.count != CorrectAnswers.count) return false;
+
+            studentAnswer.Sort();
+            CorrectAnswers.Sort();
+            for (int i = 0; i < studentAnswer.count; i++)
+            {
+                if (!studentAnswer[i].Equals(CorrectAnswers[i]))
+                    return false;
+            }
+            return true;
         }
 
         public override void Display()
@@ -27,9 +36,10 @@ namespace Examination_Management_System.QuestionModel
             int id = 1;
             foreach (var option in options)
             {
-                Answers.Add(new Answer { ID = id++, Text = option });
+                Answers.Add(new Answer ( id++, option ));
             }
-            CorrectAnswer = _correctAnswer;
+            CorrectAnswers = new AnswerList();
+            CorrectAnswers.Add(_correctAnswer);
         }
     }
 }

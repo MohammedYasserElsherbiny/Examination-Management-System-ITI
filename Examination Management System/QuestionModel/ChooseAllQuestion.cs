@@ -8,14 +8,14 @@ namespace Examination_Management_System.QuestionModel
 {
     internal class ChooseAllQuestion : Question
     {
-        public override bool CheckAnswer(params Answer[] studentAnswer)
+        public override bool CheckAnswer(AnswerList studentAnswer)
         {
-            if (studentAnswer == null || studentAnswer.Length == 0) return false;
-            if (studentAnswer.Length != CorrectAnswers.count) return false;
+            if (studentAnswer == null || studentAnswer.count == 0) return false;
+            if (studentAnswer.count != CorrectAnswers.count) return false;
 
-            Array.Sort(studentAnswer);
+            studentAnswer.Sort();
             CorrectAnswers.Sort();
-            for(int i = 0; i < studentAnswer.Length; i++)
+            for(int i = 0; i < studentAnswer.count; i++)
             {
                 if (!studentAnswer[i].Equals(CorrectAnswers[i]))
                     return false;

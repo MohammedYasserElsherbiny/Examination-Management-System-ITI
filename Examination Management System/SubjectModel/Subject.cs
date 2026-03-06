@@ -19,11 +19,7 @@ namespace Examination_Management_System.SubjectModel
         public void NotifyStudents(Exam exam)
         {
             if (exam == null) throw new ArgumentNullException(nameof(exam));
-            foreach (var student in EnrolledStudents)
-            {
-                if (student == null) continue;
-                exam.ExamStarted += student.OnExamStarted;
-            }
+            exam.Start();
         }
 
         public Subject(string name)

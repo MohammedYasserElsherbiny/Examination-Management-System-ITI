@@ -13,13 +13,14 @@ namespace Examination_Management_System.ExamModel
         public int Time { get; set; }
         public int NumberOfQuestions { get; set; }
         public List<Question> Questions { get; set; }
-        Dictionary<Question, Answer> QuestionAnswerDictionary { get; set; }
+        public Dictionary<Question, AnswerList> QuestionAnswerDictionary { get; set; }
         public Subject Subject { get; set; }
         public ExamMode Mode { get; set; }
         public event ExamStartedHandler ExamStarted;
         public abstract void ShowExam();
         public virtual void Start()
         {
+            ExamStarted?.Invoke(this, new ExamEventArgs ( this.Subject,  this ));
             Console.WriteLine($"\n=== Exam Starting ({GetType().Name}) | Subject: {Subject.Name} | Time: {Time} min ===");
             Mode = ExamMode.Starting;
         }
@@ -37,7 +38,7 @@ namespace Examination_Management_System.ExamModel
             {
                 if (question == null) continue;
 
-                if (QuestionAnswerDictionary.TryGetValue(question, out Answer studentAnswer))
+                if (QuestionAnswerDictionary.TryGetValue(question, out AnswerList studentAnswer))
                 {
                     bool correct = question.CheckAnswer(studentAnswer);
                     if (correct) score += question.Marks;
@@ -69,7 +70,7 @@ namespace Examination_Management_System.ExamModel
 
             if (this.QuestionAnswerDictionary != null)
             {
-                clone.QuestionAnswerDictionary = new Dictionary<Question, Answer>();
+                clone.QuestionAnswerDictionary = new Dictionary<Question, AnswerList>();
                 foreach (var entry in this.QuestionAnswerDictionary)
                 {
                     clone.QuestionAnswerDictionary.Add(entry.Key, entry.Value);
