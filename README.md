@@ -73,9 +73,9 @@ If the images are present in `res/` they will display below:
 
 ![UML Diagram](https://github.com/MohammedYasserElsherbiny/Examination-Management-System-ITI/blob/master/res/Screenshot%202026-03-07%20023342.png)
 
-![Sample Output](./res/screenshot.png)
+![Sample Output](https://github.com/MohammedYasserElsherbiny/Examination-Management-System-ITI/blob/master/res/Screenshot%202026-03-07%20023810.png)
 
-![Logged Questions](./res/logged_questions.png)
+![Logged Questions](https://github.com/MohammedYasserElsherbiny/Examination-Management-System-ITI/blob/master/res/Screenshot%202026-03-07%20023823.png)
 
 ## Contributing
 
