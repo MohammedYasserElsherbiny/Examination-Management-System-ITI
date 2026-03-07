@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Examination_Management_System.AnswerModel
 {
-    internal class Answer : IComparable<Answer>
+    public class Answer : IComparable<Answer>
     {
         public int ID { get; set; }
         public string Text { get; set; }

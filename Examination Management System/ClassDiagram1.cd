@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Examination_Management_System.AnswerModel.Answer" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAQEgAAAAAAAAAAAAIAAAAAACAAAAAA=</HashCode>
+      <FileName>AnswerModel\Answer.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Examination_Management_System.AnswerModel.AnswerList" Collapsed="true">
+    <Position X="13" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAAEDAAQACAAAAAAAAAAAAAAAAAAAIA=</HashCode>
+      <FileName>AnswerModel\AnswerList.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.ExamModel.Exam" Collapsed="true">
+    <Position X="5.25" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAKAAAAQUgIAAAAAAAAAgAIAGAAAgAAAAARg=</HashCode>
+      <FileName>ExamModel\Exam.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Examination_Management_System.ExamModel.PracticeExam" Collapsed="true">
+    <Position X="6.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAg=</HashCode>
+      <FileName>ExamModel\PracticeExam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.ExamModel.FinalExam" Collapsed="true">
+    <Position X="4" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAg=</HashCode>
+      <FileName>ExamModel\FinalExam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.QuestionModel.ChooseAllQuestion" Collapsed="true">
+    <Position X="4.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAQAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>QuestionModel\ChooseAllQuestion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.QuestionModel.ChooseOneQuestion" Collapsed="true">
+    <Position X="8.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAQAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>QuestionModel\ChooseOneQuestion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.QuestionModel.QuestionList" Collapsed="true">
+    <Position X="11.25" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>QuestionModel\QuestionList.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.QuestionModel.Question" Collapsed="true">
+    <Position X="6.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAAAAAAEgAADAQAAAAAAAIAAQAQIAAAAAAA=</HashCode>
+      <FileName>QuestionModel\Question.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.QuestionModel.TrueFalseQuestion" Collapsed="true">
+    <Position X="6.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAQAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>QuestionModel\TrueFalseQuestion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.EventInfrastructure.ExamEventArgs" Collapsed="true">
+    <Position X="14.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAAA=</HashCode>
+      <FileName>EventInfrastructure\ExamEventArgs.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.StudentModel.Student" Collapsed="true">
+    <Position X="13" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAggAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>StudentModel\Student.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Examination_Management_System.SubjectModel.Subject" Collapsed="true">
+    <Position X="14.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAEAAAgQAAAABAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>SubjectModel\Subject.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="Examination_Management_System.ExamModel.ExamMode" Collapsed="true">
+    <Position X="11.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAEAAAAAAAAAQAAAAAQAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ExamModel\ExamMode.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Delegate Name="Examination_Management_System.EventInfrastructure.ExamStartedHandler" Collapsed="true">
+    <Position X="11.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAQAgAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EventInfrastructure\ExamStartedHandler.cs</FileName>
+    </TypeIdentifier>
+  </Delegate>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

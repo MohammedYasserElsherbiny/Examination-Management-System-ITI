@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Examination_Management_System.AnswerModel
 {
-    internal class AnswerList
+    public class AnswerList
     {
         public List<Answer> _answers { get; set; }
         public int count { get => _answers.Count; }
