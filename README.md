@@ -5,6 +5,7 @@ Console-based Examination Management System implemented in C# (.NET 10).
 ## Overview
 
 This project models a small exam platform featuring:
+
 - Multiple question types (`TrueFalseQuestion`, `ChooseOneQuestion`, `ChooseAllQuestion`).
 - Practice and Final exam types (`PracticeExam`, `FinalExam`).
 - Simple student notification using events (`ExamStartedHandler`, `ExamEventArgs`).
@@ -30,7 +31,6 @@ The implementation follows an object-oriented design with inheritance, polymorph
 - `EventInfrastructure/ExamStartedHandler.cs`, `EventInfrastructure/ExamEventArgs.cs`
 - `Repository.cs` — generic repository using arrays
 
-
 ## Build and run
 
 1. From the repository root run:
@@ -44,6 +44,7 @@ The implementation follows an object-oriented design with inheritance, polymorph
 3. Follow the console prompt to select exam type (enter `1` for Practice or `2` for Final).
 
 On exam selection the program will:
+
 - Create/append question logs in files used by `QuestionList` (the demo creates `QsP.txt` for Practice and `QsF.txt` for Final).
 - Notify enrolled students when the exam starts (console messages).
 - Display the exam questions and simulated student answers, then finish and print results.
@@ -60,8 +61,22 @@ On exam selection the program will:
 - `QuestionList` logs each added question to a file passed via its constructor.
 - `AnswerList` and `Repository<T>` use internal arrays/lists but keep a simple API (`Add`, indexer, `GetById`, `Sort`).
 
+## Images
+
+The repository includes a `res` folder for supporting images used in the README and documentation. Place three images in the `res` folder and they will render here. Recommended filenames (adjust if your files differ):
+
+- `res/diagram.png` — UML class diagram
+- `res/screenshot.png` — sample console output / screenshot
+- `res/logged_questions.png` — example of the logged question file
+
+If the images are present in `res/` they will display below:
+
+![UML Diagram](res/diagram.png)
+
+![Sample Output](res/screenshot.png)
+
+![Logged Questions](res/logged_questions.png)
+
 ## Contributing
 
 Contributions are welcome. Please open issues or pull requests for any bug fixes or feature improvements.
-
-![ay 7aga](res\Screenshot 2026-03-07 023342.png)
