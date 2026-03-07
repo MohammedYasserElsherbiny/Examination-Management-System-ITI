@@ -64,3 +64,4 @@ On exam selection the program will:
 
 Contributions are welcome. Please open issues or pull requests for any bug fixes or feature improvements.
 
+![ay 7aga](res\Screenshot 2026-03-07 023342.png)
